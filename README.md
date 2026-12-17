@@ -1,4 +1,4 @@
-# Crossover_QSim
+# Quantum-classical crossover in fault-tolerant quantum dynamics simulation
 
 
 This repository contains the data and code for the manuscript: "Quantum-classical crossover in fault-tolerant quantum dynamics simulation", posted on arXiv:2607.16116
